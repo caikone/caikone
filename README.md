@@ -28,7 +28,7 @@
 
 | Web 工作台 | 风险判定 |
 |:---:|:---:|
-| ![Web 工作台](https://raw.githubusercontent.com/caikone/projects/main/Agent/TAgent/docs/screenshots/anti-fraud-empty.png) | ![风险判定](https://raw.githubusercontent.com/caikone/projects/main/Agent/TAgent/docs/screenshots/anti-fraud-alert-card.png) |
+| ![Web 工作台](assets/web-ui.png) | ![风险判定](assets/verdict.png) |
 | *反诈助手 Web 界面* | *18 信号定级 + 证据标签* |
 
 ## 🧰 技术栈
