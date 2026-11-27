@@ -1,7 +1,7 @@
 <h1 align="center">你好，我是 唐瑶 👋</h1>
 
 <p align="center">
-  软件工程技术专业 · 聚焦大语言模型应用与智能体（Agent）开发
+  人工智能专业 · 聚焦大语言模型应用与智能体（Agent）开发
 </p>
 
 <p align="center">
